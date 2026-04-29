@@ -17,3 +17,7 @@ tools/
 # OS / editor
 Thumbs.db
 .DS_Store
+
+# Local launchers
+*.lnk
+*.bat
