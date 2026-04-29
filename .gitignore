@@ -1,0 +1,19 @@
+﻿# Python cache / venv
+__pycache__/
+*.pyc
+.venv313/
+.pw-browsers/
+
+# Generated artifacts
+outputs/
+state/
+
+# Local docs / tools if not needed for release
+references/
+docs/
+tests/
+tools/
+
+# OS / editor
+Thumbs.db
+.DS_Store
